@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    padding-top: 3;
+}
+
+.card {
+    border: 2px;
+    border-style: groove;
+    width: 303px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    border-radius: 0.3rem;
+    border-color: rgb(0, 0, 255, 0.4);
+
+}
+
+.img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(35, 170, 35, 0.3);
+}
+
+.price-container {
+    background-color: rgb(35, 170, 35, 0.3);
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+p {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+
+}
+
+h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    padding-left: 2rem;
+    color: rgb(0, 0, 255, 0.7);
+    animation: transform 3s ease-in;
+
+}
+
+h3:hover {
+    transform: scale(1.2);
+    text-decoration: underline blue;
+    cursor: pointer;
+
+}
+
+span {
+    color: darkblue;
+}
+
+.rate-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: rgb(238, 166, 11);
+}
